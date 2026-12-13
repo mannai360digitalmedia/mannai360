@@ -1,0 +1,519 @@
+/* Mannai360 logo-inspired navy, electric blue and golden-yellow palette. */
+.public-blue.public-blue {
+  --midnight: #03165b;
+  --navy: #062b83;
+  --cobalt: #0868eb;
+  --cerulean: #0085ff;
+  --sky: #85bce5;
+  --aqua: #77cedd;
+  --turquoise: #319fb4;
+  --periwinkle: #b8c8ec;
+  --baby-blue: #d0e8f7;
+  --pale-blue: #edf4fc;
+  --primary: var(--cobalt);
+  --primary-light: var(--baby-blue);
+  --brand-gold: #ffca16;
+  --brand-gold-light: #fff2bd;
+  --accent: var(--brand-gold);
+  --ink: var(--midnight);
+  --body: #415b7a;
+  --muted: #526a87;
+  --line: #c5d7ed;
+  --surface: var(--pale-blue);
+  color: var(--body);
+  background: var(--pale-blue);
+}
+.public-blue.public-blue .site-header {
+  background: #03165bf5;
+  border-bottom: 1px solid #85bce53d;
+  color: var(--baby-blue);
+}
+.public-blue.public-blue .site-header .logo {
+  color: #f4f8ff;
+}
+.public-blue.public-blue .site-header .logo em {
+  color: var(--aqua);
+}
+.public-blue.public-blue .site-header .logo small {
+  color: var(--periwinkle);
+}
+.public-blue.public-blue .logo-mark {
+  color: var(--aqua);
+  background: #85bce521;
+}
+.public-blue.public-blue .nav-links a {
+  color: var(--baby-blue);
+}
+.public-blue.public-blue .nav-links a.active,
+.public-blue.public-blue .nav-links a:hover {
+  color: var(--aqua);
+}
+.public-blue.public-blue .nav-links a.active::after {
+  background: var(--aqua);
+}
+.public-blue.public-blue .site-header .nav-cta {
+  background: var(--baby-blue);
+  color: var(--navy);
+  border-color: var(--baby-blue);
+}
+.public-blue.public-blue .menu-toggle {
+  background: #183568;
+  color: var(--pale-blue);
+  border-color: #85bce560;
+}
+.public-blue.public-blue .button:not(.secondary):not(.text-button):not(.amber) {
+  background: linear-gradient(115deg, var(--cobalt), #236ba9);
+  color: #fff;
+  border-color: transparent;
+}
+.public-blue.public-blue .button:not(.text-button):hover {
+  box-shadow: 0 8px 24px #2457c533;
+}
+.public-blue.public-blue .button.secondary {
+  background: #f5faff;
+  color: var(--navy);
+  border-color: #a6c4e5;
+}
+.public-blue.public-blue .button.text-button {
+  background: transparent;
+  color: var(--cobalt);
+  box-shadow: none;
+}
+.public-blue.public-blue .button.amber {
+  background: var(--aqua);
+  color: var(--midnight);
+}
+.public-blue.public-blue .blue-hero {
+  background: radial-gradient(ellipse at 45% 10%, #b8c8ecb3, transparent 55%),
+    linear-gradient(145deg, var(--baby-blue), var(--pale-blue) 60%, #ddf3f7);
+}
+.public-blue.public-blue .blue-hero h1 {
+  color: var(--midnight);
+}
+.public-blue.public-blue .blue-hero h1 span + span {
+  color: var(--cobalt);
+}
+.public-blue.public-blue .blue-kicker {
+  color: #31588a;
+}
+.public-blue.public-blue .blue-hero-copy > p {
+  color: #415b7a;
+}
+.public-blue.public-blue .blue-orbit-ticks {
+  opacity: 0.75;
+}
+.public-blue.public-blue .orbit-card-inner {
+  background: linear-gradient(
+    140deg,
+    var(--pale-blue),
+    var(--sky),
+    var(--cerulean)
+  );
+  border: 2px solid var(--brand-gold);
+}
+.public-blue.public-blue .orbit-card-1 .orbit-card-inner {
+  background: linear-gradient(145deg, var(--cobalt), var(--midnight));
+}
+.public-blue.public-blue .orbit-card-3 .orbit-card-inner {
+  background: linear-gradient(145deg, var(--turquoise), var(--navy));
+}
+.public-blue.public-blue .blue-playground {
+  background: radial-gradient(
+    ellipse at 55% 55%,
+    #276b95 0,
+    var(--navy) 40%,
+    var(--midnight) 80%
+  );
+}
+.public-blue.public-blue .blue-playground .blue-kicker {
+  color: var(--aqua);
+}
+.public-blue.public-blue .blue-section-top h2 {
+  color: var(--pale-blue);
+}
+.public-blue.public-blue .blue-section-top p {
+  color: var(--periwinkle);
+}
+.public-blue.public-blue .blue-glass-card {
+  background: linear-gradient(150deg, #b8c8ec3b, #77cedd1c);
+  border-color: #b8c8ec88;
+}
+.public-blue.public-blue .blue-glass-card.is-selected {
+  border-color: var(--aqua);
+  box-shadow:
+    0 20px 60px #030d2c88,
+    0 0 30px #77cedd22;
+}
+.public-blue.public-blue .blue-card-art {
+  background: radial-gradient(circle at 50% 70%, #77cedd45, transparent 70%);
+}
+.public-blue.public-blue .blue-card-copy {
+  background: linear-gradient(transparent, #101d42a8);
+}
+.public-blue.public-blue .blue-card-copy p,
+.public-blue.public-blue .blue-art-note {
+  color: var(--baby-blue);
+}
+.public-blue.public-blue .blue-gallery-controls button:hover {
+  background: var(--cerulean);
+}
+.public-blue.public-blue .tinted {
+  background: linear-gradient(130deg, #e0e8f8, var(--baby-blue), #d9f0f5);
+}
+.public-blue.public-blue .card {
+  background: #f9fcff;
+  border-color: #bbd1e9;
+  box-shadow: 0 14px 40px #1835680b;
+}
+.public-blue.public-blue .service-card {
+  background: linear-gradient(150deg, #fff, #e6eefb);
+}
+.public-blue.public-blue .public-depth-card:nth-child(2) .service-card {
+  background: linear-gradient(150deg, #fff, #dcf1f5);
+}
+.public-blue.public-blue .public-depth-card:nth-child(3) .service-card {
+  background: linear-gradient(150deg, #fff, #e0e5f7);
+}
+.public-blue.public-blue .service-icon {
+  background: var(--baby-blue);
+  color: var(--cobalt);
+}
+.public-blue.public-blue .badge {
+  background: #dce7fa;
+  color: #234c98;
+}
+.public-blue.public-blue .client-strip {
+  background: #e2ebf9;
+  border-block: 1px solid #c8d8ec;
+}
+.public-blue.public-blue .logo-track span {
+  color: var(--navy);
+}
+.public-blue.public-blue .stats {
+  background: linear-gradient(110deg, var(--navy), var(--cobalt), #246f92);
+  border-color: transparent;
+}
+.public-blue.public-blue .stats span {
+  color: var(--aqua);
+}
+.public-blue.public-blue .stats p {
+  color: var(--pale-blue);
+}
+.public-blue.public-blue .stats > div {
+  border-color: #d0e8f733;
+}
+.public-blue.public-blue .testimonial {
+  background: linear-gradient(135deg, #e1e8fa, #dcf0f7);
+  border: 1px solid #becfe8;
+  border-radius: 28px;
+}
+.public-blue.public-blue .star-row,
+.public-blue.public-blue .quote-mark {
+  color: #277fb5;
+}
+.public-blue.public-blue .cta {
+  background: radial-gradient(
+    ellipse at 85% 100%,
+    #277fb5,
+    var(--navy) 55%,
+    var(--midnight)
+  );
+  color: var(--baby-blue);
+}
+.public-blue.public-blue .cta h2,
+.public-blue.public-blue .cta .eyebrow {
+  color: var(--pale-blue);
+}
+.public-blue.public-blue .page-heading {
+  background: radial-gradient(
+    ellipse at 90% 100%,
+    #277fb5,
+    var(--navy) 55%,
+    var(--midnight)
+  );
+  color: var(--baby-blue);
+  border-bottom: 1px solid #77cedd55;
+}
+.public-blue.public-blue .page-heading h1 {
+  color: #f4f8ff;
+}
+.public-blue.public-blue .page-heading p {
+  color: var(--baby-blue);
+}
+.public-blue.public-blue .page-heading .eyebrow {
+  color: var(--aqua);
+}
+.public-blue.public-blue .filters button {
+  background: #e0eafa;
+  color: var(--navy);
+  border-color: #b8c8ec;
+}
+.public-blue.public-blue .filters button.active {
+  background: var(--cobalt);
+  color: #fff;
+}
+.public-blue.public-blue input,
+.public-blue.public-blue textarea,
+.public-blue.public-blue select {
+  background: #f8fcff;
+  border-color: #abc6e1;
+  color: var(--midnight);
+}
+.public-blue.public-blue input::placeholder,
+.public-blue.public-blue textarea::placeholder {
+  color: #59718d;
+}
+.public-blue.public-blue :is(input, textarea, select):focus {
+  border-color: var(--cerulean);
+}
+.public-blue.public-blue .map-panel {
+  background-color: #d9edf5;
+  background-image: linear-gradient(#9ec5dc66 1px, transparent 1px),
+    linear-gradient(90deg, #9ec5dc66 1px, transparent 1px);
+  color: var(--navy);
+}
+.public-blue.public-blue .contact-details svg {
+  color: #24779b;
+}
+.public-blue.public-blue .timeline {
+  border-color: var(--periwinkle);
+}
+.public-blue.public-blue footer {
+  background: linear-gradient(120deg, var(--midnight), #17365f);
+  color: var(--baby-blue);
+  border-top: 1px solid #77cedd55;
+}
+.public-blue.public-blue footer :is(h3, strong, .logo) {
+  color: var(--pale-blue);
+}
+.public-blue.public-blue footer .logo em,
+.public-blue.public-blue footer a:hover,
+.public-blue.public-blue .footer-bottom span:last-child a {
+  color: var(--aqua);
+}
+.public-blue.public-blue footer .logo small,
+.public-blue.public-blue footer .demo-note {
+  color: var(--periwinkle);
+}
+.public-blue.public-blue .footer-grid .row {
+  color: var(--sky);
+}
+.public-blue.public-blue .footer-bottom {
+  border-color: #85bce53d;
+}
+.public-blue.public-blue .newsletter button {
+  background: var(--aqua);
+  color: var(--midnight);
+  font-weight: 600;
+}
+.public-blue.public-blue .newsletter input {
+  background: #edf4fc;
+  color: var(--midnight);
+}
+.public-blue.public-blue .blue-hero-footer {
+  color: #466484;
+  border-color: #9fb8d9;
+}
+.public-blue.public-blue :focus-visible {
+  outline-color: #2787b5;
+  outline-offset: 4px;
+}
+.public-blue.public-blue
+  :is(.site-header, footer, .blue-playground)
+  :focus-visible {
+  outline-color: var(--aqua);
+}
+@media (max-width: 900px) {
+  .public-blue.public-blue .nav-links.open {
+    background: var(--navy);
+    border-color: #85bce544;
+    box-shadow: 0 15px 30px #101d4233;
+  }
+}
+
+/* Gold echoes the arrow in the supplied logo; navy keeps labels readable. */
+.public-blue.public-blue .site-header .logo em,
+.public-blue.public-blue footer .logo em {
+  color: #56aaff;
+}
+.public-blue.public-blue .site-header .logo-mark,
+.public-blue.public-blue footer .logo-mark {
+  color: #5aaaff;
+}
+.public-blue.public-blue .nav-links a.active,
+.public-blue.public-blue .nav-links a:hover {
+  color: var(--brand-gold);
+}
+.public-blue.public-blue .nav-links a.active::after {
+  background: var(--brand-gold);
+}
+.public-blue.public-blue .site-header .button.nav-cta,
+.public-blue.public-blue .blue-hero-actions .button,
+.public-blue.public-blue .button.amber,
+.public-blue.public-blue .newsletter button {
+  background: linear-gradient(115deg, #ffda4a, var(--brand-gold));
+  color: var(--midnight);
+  border-color: var(--brand-gold);
+}
+.public-blue.public-blue .site-header .button.nav-cta:hover,
+.public-blue.public-blue .blue-hero-actions .button:hover,
+.public-blue.public-blue .button.amber:hover {
+  box-shadow: 0 8px 25px #ffca1640;
+}
+.public-blue.public-blue .blue-hero-copy .blue-kicker > span,
+.public-blue.public-blue .star-row {
+  color: #946800;
+}
+.public-blue.public-blue .blue-hero-copy .blue-kicker {
+  border-color: #dfbd45;
+  background: #fff9e8;
+}
+.public-blue.public-blue .blue-hero h1 span + span {
+  color: #0868eb;
+}
+.public-blue.public-blue .blue-playground .blue-kicker {
+  color: var(--brand-gold);
+}
+.public-blue.public-blue .blue-glass-card.is-selected {
+  border-color: var(--brand-gold);
+  box-shadow:
+    0 20px 60px #030d2c88,
+    0 0 28px #ffca161c;
+}
+.public-blue.public-blue .blue-gallery-controls button:hover {
+  background: var(--brand-gold);
+  color: var(--midnight);
+}
+.public-blue.public-blue .blue-gallery-controls strong {
+  color: var(--brand-gold-light);
+}
+.public-blue.public-blue .stats span {
+  color: var(--brand-gold);
+}
+.public-blue.public-blue .public-depth-card:nth-child(2) .service-icon {
+  background: var(--brand-gold-light);
+  color: var(--navy);
+}
+.public-blue.public-blue .service-card:hover {
+  border-color: #dfbd45;
+}
+.public-blue.public-blue .page-heading .eyebrow,
+.public-blue.public-blue .cta .eyebrow {
+  color: var(--brand-gold);
+}
+.public-blue.public-blue footer a:hover,
+.public-blue.public-blue .footer-bottom span:last-child a {
+  color: var(--brand-gold);
+}
+.public-blue.public-blue
+  :is(.site-header, footer, .blue-playground)
+  :focus-visible {
+  outline-color: var(--brand-gold);
+}
+.public-scroll-progress {
+  background: linear-gradient(90deg, #0868eb 0%, #0085ff 75%, #ffca16 100%);
+}
+
+/* Media artwork inherits the blue card palette; gold remains on the outline. */
+.public-blue.public-blue .orbit-card-inner {
+  isolation: isolate;
+}
+.digital-media-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  mix-blend-mode: luminosity;
+}
+.public-blue.public-blue .orbit-card-inner .digital-media-picture {
+  opacity: 0.9;
+}
+.public-blue.public-blue .orbit-card-inner::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, #03165bdb);
+  pointer-events: none;
+}
+.public-blue.public-blue .orbit-card-inner > span {
+  z-index: 1;
+  color: #fff;
+  text-shadow: 0 1px 3px #03165b;
+}
+.public-blue.public-blue .blue-card-art {
+  background: #1770be;
+  isolation: isolate;
+}
+.public-blue.public-blue .blue-card-art .digital-media-picture {
+  opacity: 0.95;
+}
+
+/* The original blue wordmark sits naturally on a clean white navigation bar. */
+.public-blue.public-blue .site-header {
+  background: #fff;
+  border-bottom: 1px solid #dce7f6;
+  color: var(--midnight);
+}
+.public-blue.public-blue .site-header.scrolled {
+  box-shadow: 0 6px 22px #03165b0c;
+}
+.public-blue.public-blue .site-header .nav {
+  height: 88px;
+  gap: 22px;
+}
+.public-blue.public-blue .site-header .brand-logo-frame {
+  width: 210px;
+  height: 64px;
+  border-radius: 0;
+  background: transparent;
+}
+.public-blue.public-blue .site-header .nav-links a {
+  color: var(--midnight);
+}
+.public-blue.public-blue .site-header .nav-links a:hover,
+.public-blue.public-blue .site-header .nav-links a.active {
+  color: var(--cobalt);
+}
+.public-blue.public-blue .site-header .nav-links a.active::after {
+  background: var(--brand-gold);
+  height: 3px;
+}
+.public-blue.public-blue .site-header .menu-toggle {
+  background: #edf4ff;
+  color: var(--navy);
+  border-color: #cbdcf3;
+}
+.public-blue.public-blue .site-header :focus-visible {
+  outline-color: var(--cobalt);
+}
+@media (max-width: 900px) {
+  .public-blue.public-blue .site-header .nav-links.open {
+    background: #fff;
+    border-color: #dce7f6;
+    box-shadow: 0 12px 20px #03165b12;
+  }
+}
+@media (max-width: 600px) {
+  .public-blue.public-blue .site-header .nav {
+    height: 76px;
+    gap: 12px;
+  }
+  .public-blue.public-blue .site-header .brand-logo-frame {
+    width: 154px;
+    height: 48px;
+  }
+  .public-blue.public-blue .site-header .nav-cta {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .public-blue.public-blue .site-header .brand-logo-frame {
+    width: 138px;
+    height: 44px;
+  }
+  .public-blue.public-blue .site-header .nav {
+    gap: 8px;
+  }
+}
