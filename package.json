@@ -17,6 +17,8 @@
     "jobs:recurring": "node server/scripts/recurring.js"
   },
   "dependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
     "dotenv": "18.0.10",
     "express": "5.3.0",
     "express-rate-limit": "8.7.5",
@@ -25,21 +27,19 @@
     "lucide-react": "0.468.0",
     "multer": "2.5.0",
     "mysql2": "3.26.1",
+    "postcss": "8.5.34",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "react-helmet-async": "2.0.5",
     "react-hook-form": "7.54.2",
     "react-router-dom": "6.30.6",
     "recharts": "3.11.3",
-    "sharp": "0.35.6"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "4.3.4",
-    "autoprefixer": "10.4.20",
-    "postcss": "8.5.34",
-    "prettier": "3.4.2",
+    "sharp": "0.35.6",
     "tailwindcss": "3.4.17",
     "vite": "6.4.6"
+  },
+  "devDependencies": {
+    "prettier": "3.4.2"
   },
   "engines": {
     "node": ">=22.12.0"
