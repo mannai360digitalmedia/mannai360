@@ -29,6 +29,8 @@ Set these in the web app environment panel; never prefix secrets with `VITE_`:
 
 Do not set `DB_SOCKET` on Hostinger unless explicitly instructed by the provider. It is optional for local Unix-socket development. Remote MySQL 8 connections need TLS; do not enable untrusted RSA key retrieval to bypass connection errors.
 
+For contact email notifications, set `RESEND_API_KEY`, `RESEND_FROM`, and `MAIL_TO` in the app environment. `RESEND_FROM` must use a sender domain verified in Resend. Until these are set, contact messages are saved in MySQL but no notification is sent. Do not upload the local `.env` file.
+
 Confirm with hPanel/support which writable directory survives deployment and is included in backups. Upload persistence has **not** been verified on this client's account. If no persistent directory is available, replace `server/routes/uploads.js` with private object storage before accepting real uploads. Private receipts must retain authorization checks; do not expose the upload directory directly through a public URL.
 
 Redirect alternate domains (including www if unused) to `APP_ORIGIN`. Browser writes enforce that origin, and production cookies require HTTPS.
