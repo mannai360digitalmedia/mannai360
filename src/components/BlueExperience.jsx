@@ -82,7 +82,7 @@ export default function BlueExperience() {
     if (still || !autoRotate || hovered || !galleryVisible) return;
     const timer = setInterval(
       () => setActive((v) => (v + 1) % studies.length),
-      3500,
+      2500,
     );
     return () => clearInterval(timer);
   }, [still, autoRotate, hovered, galleryVisible]);
